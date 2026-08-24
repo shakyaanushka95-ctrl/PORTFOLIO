@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern interactive personal portfolio." />
+  <title>Your Name — Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Mouse Glow -->
+  <div class="cursor-glow"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+
+    <a href="#home" class="logo">
+      <span>Y</span>N.
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="navMenu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero section" id="home">
+
+      <div class="hero-grid"></div>
+
+      <div class="hero-content reveal">
+
+        <p class="eyebrow">
+          <span class="pulse"></span>
+          AVAILABLE FOR NEW PROJECTS
+        </p>
+
+        <h1>
+          Creative ideas.<br>
+          <span>Beautifully built.</span>
+        </h1>
+
+        <p class="hero-text">
+          I’m <strong>Anushka Shakya</strong>, a creative developer who turns
+          thoughtful ideas into memorable digital experiences.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#work" class="btn btn-primary">
+            Explore my work
+            <span>↗</span>
+          </a>
+
+          <a href="#contact" class="text-link">
+            Let's talk <span>→</span>
+          </a>
+
+        </div>
+
+        <div class="hero-meta">
+
+          <div>
+            <strong>03+</strong>
+            <span>Years creating</span>
+          </div>
+
+          <div>
+            <strong>24</strong>
+            <span>Projects shipped</span>
+          </div>
+
+          <div>
+            <strong>12</strong>
+            <span>Happy clients</span>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- HERO ART -->
+      <div class="hero-art reveal">
+
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="floating-card card-main">
+
+          <div class="card-top">
+            <span>01 / 04</span>
+            <span>✦</span>
+          </div>
+
+          <div class="mini-line"></div>
+
+          <h3>
+            Digital<br>
+            <em>craft.</em>
+          </h3>
+
+          <p>Design · Code · Motion</p>
+
+        </div>
+
+
+        <div class="floating-card card-small">
+
+          <span class="dot"></span>
+          <span>Currently creating</span>
+
+        </div>
+
+        <div class="scroll-note">
+          SCROLL TO DISCOVER ↓
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+
+      <div class="section-heading reveal">
+
+        <p class="eyebrow">
+          01 — ABOUT
+        </p>
+
+        <h2>
+          A little bit<br>
+          <span>about me.</span>
+        </h2>
+
+      </div>
+
+
+      <div class="about-layout">
+
+        <div class="about-copy reveal">
+
+          <p class="large-copy">
+            I believe the best digital work lives somewhere between
+            <span>clarity and character.</span>
+          </p>
+
+          <p>
+            I enjoy creating interfaces that feel effortless to use but
+            impossible to forget. My approach combines clean development,
+            strong visual direction and small interactions that make a
+            page feel alive.
+          </p>
+
+          <p>
+            When I’m away from my screen, you’ll usually find me exploring
+            new places, collecting inspiration, or making something with
+            my hands.
+          </p>
+
+        </div>
+
+
+        <div class="about-facts reveal">
+
+          <div class="fact">
+            <span>Based in</span>
+            <strong>Kathmandu, Nepal</strong>
+          </div>
+
+          <div class="fact">
+            <span>Focus</span>
+            <strong>Web · UI · Creative Dev</strong>
+          </div>
+
+          <div class="fact">
+            <span>Style</span>
+            <strong>Minimal · Bold · Human</strong>
+          </div>
+
+          <div class="fact">
+            <span>Currently</span>
+            <strong>Open to collaborations</strong>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= WORK ================= -->
+    <section class="section work" id="work">
+
+      <div class="section-heading work-heading reveal">
+
+        <div>
+
+          <p class="eyebrow">
+            02 — SELECTED WORK
+          </p>
+
+          <h2>
+            Things I've<br>
+            <span>made.</span>
+          </h2>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+
+          <button class="filter active" data-filter="all">
+            All
+          </button>
+
+          <button class="filter" data-filter="web">
+            Web
+          </button>
+
+          <button class="filter" data-filter="design">
+            Design
+          </button>
+
+          <button class="filter" data-filter="creative">
+            Creative
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="projects">
+
+        <!-- PROJECT 01 -->
+        <article class="project-card reveal" data-category="web">
+
+          <div class="project-visual visual-one">
+
+            <span class="project-number">
+              01
+            </span>
+
+            <div class="mock-window">
+
+              <div class="window-bar">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+
+              <div class="mock-content">
+                <b>NOIR</b>
+                <span>STUDIO</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="project-info">
+
+            <div>
+              <span>Web Design</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Noir Studio</h3>
+
+            <p>
+              A cinematic website for an independent creative studio.
+            </p>
+
+            <a href="#contact">
+              View project ↗
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 02 -->
+        <article class="project-card reveal" data-category="design">
+
+          <div class="project-visual visual-two">
+
+            <span class="project-number">
+              02
+            </span>
+
+            <div class="poster">
+
+              <small>
+                FORM / 26
+              </small>
+
+              <strong>
+                LESS<br>
+                BUT<br>
+                <i>BETTER.</i>
+              </strong>
+
+            </div>
+
+          </div>
+
+
+          <div class="project-info">
+
+            <div>
+              <span>Brand Design</span>
+              <span>2026</span>
+            </div>
+
+            <h3>Form Objects</h3>
+
+            <p>
+              A visual identity built around restraint, texture and contrast.
+            </p>
+
+            <a href="#contact">
+              View project ↗
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- PROJECT 03 -->
+        <article class="project-card reveal" data-category="creative">
+
+          <div class="project-visual visual-three">
+
+            <span class="project-number">
+              03
+            </span>
+
+            <div class="shape">
+              <span>PLAY</span>
+            </div>
+
+          </div>
+
+
+          <div class="project-info">
+
+            <div>
+              <span>Interactive</span>
+              <span>2025</span>
+            </div>
+
+            <h3>Afterglow</h3>
+
+            <p>
+              An experimental interactive space exploring light and movement.
+            </p>
+
+            <a href="#contact">
+              View project ↗
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section skills" id="skills">
+
+      <div class="section-heading reveal">
+
+        <p class="eyebrow">
+          03 — TOOLKIT
+        </p>
+
+        <h2>
+          What I<br>
+          <span>bring.</span>
+        </h2>
+
+      </div>
+
+
+      <div class="skills-grid reveal">
+
+        <div class="skill-item">
+
+          <span>01</span>
+
+          <h3>Frontend</h3>
+
+          <p>
+            HTML · CSS · JavaScript · Responsive UI
+          </p>
+
+        </div>
+
+
+        <div class="skill-item">
+
+          <span>02</span>
+
+          <h3>Visual Design</h3>
+
+          <p>
+            Typography · Layout · Branding · Art Direction
+          </p>
+
+        </div>
+
+
+        <div class="skill-item">
+
+          <span>03</span>
+
+          <h3>Interaction</h3>
+
+          <p>
+            Motion · Micro-interactions · Prototypes
+          </p>
+
+        </div>
+
+
+        <div class="skill-item">
+
+          <span>04</span>
+
+          <h3>Creative</h3>
+
+          <p>
+            Concepts · Storytelling · Visual Experiments
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="marquee">
+
+        <div>
+          CREATE • EXPLORE • BUILD • PLAY •
+          CREATE • EXPLORE • BUILD • PLAY •
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+
+      <div class="contact-box reveal">
+
+        <p class="eyebrow">
+          04 — GET IN TOUCH
+        </p>
+
+        <h2>
+          Have an idea?<br>
+          <span>Let's make it real.</span>
+        </h2>
+
+        <p>
+          Tell me a little about what you're working on.
+          I’d love to hear it.
+        </p>
+
+        <a
+          href="mailto:hello@example.com"
+          class="contact-email"
+        >
+          shakyanushka95@gmail.com
+          <span>↗</span>
+        </a>
+
+      </div>
+
+
+      <div class="contact-footer">
+
+        <span>
+          © 2026 Anushka Shakya
+        </span>
+
+        <div>
+
+          <a href="#">IG</a>
+          <a href="#">LI</a>
+          <a href="#">GH</a>
+
+        </div>
+
+        <span>
+          Made with intention.
+        </span>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- BACK TO TOP -->
+  <button
+    class="back-top"
+    id="backTop"
+    aria-label="Back to top"
+  >
+    ↑
+  </button>
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+
+    const navbar = document.getElementById("navbar");
+
+    const backTop = document.getElementById("backTop");
+
+    const menuToggle =
+      document.getElementById("menuToggle");
+
+    const navMenu =
+      document.getElementById("navMenu");
+
+    const navLinks =
+      document.querySelectorAll(".nav-link");
+
+    const sections =
+      document.querySelectorAll("section[id]");
+
+    const filters =
+      document.querySelectorAll(".filter");
+
+    const projects =
+      document.querySelectorAll(".project-card");
+
+
+    /* NAVBAR ON SCROLL */
+
+    window.addEventListener("scroll", () => {
+
+      navbar.classList.toggle(
+        "scrolled",
+        window.scrollY > 40
+      );
+
+      backTop.classList.toggle(
+        "show",
+        window.scrollY > 500
+      );
+
+
+      let current = "";
+
+      sections.forEach(section => {
+
+        if (
+          window.scrollY >=
+          section.offsetTop - 180
+        ) {
+          current = section.id;
+        }
+
+      });
+
+
+      navLinks.forEach(link => {
+
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href") ===
+          "#" + current
+        );
+
+      });
+
+    });
+
+
+    /* BACK TO TOP */
+
+    backTop.addEventListener("click", () => {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
+
+
+    /* MOBILE MENU */
+
+    menuToggle.addEventListener("click", () => {
+
+      const open =
+        navMenu.classList.toggle("open");
+
+      menuToggle.classList.toggle(
+        "open",
+        open
+      );
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        open
+      );
+
+    });
+
+
+    navLinks.forEach(link => {
+
+      link.addEventListener("click", () => {
+
+        navMenu.classList.remove("open");
+
+        menuToggle.classList.remove("open");
+
+        menuToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      });
+
+    });
+
+
+    /* PROJECT FILTER */
+
+    filters.forEach(filter => {
+
+      filter.addEventListener("click", () => {
+
+        filters.forEach(button => {
+          button.classList.remove("active");
+        });
+
+        filter.classList.add("active");
+
+        const selected =
+          filter.dataset.filter;
+
+
+        projects.forEach(project => {
+
+          const match =
+            selected === "all" ||
+            project.dataset.category === selected;
+
+          project.classList.toggle(
+            "hidden",
+            !match
+          );
+
+        });
+
+      });
+
+    });
+
+
+    /* SCROLL REVEAL */
+
+    const observer =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add(
+                "visible"
+              );
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach(element => {
+
+        observer.observe(element);
+
+      });
+
+
+    /* MOUSE GLOW */
+
+    const glow =
+      document.querySelector(".cursor-glow");
+
+
+    window.addEventListener(
+      "pointermove",
+      event => {
+
+        glow.style.left =
+          event.clientX + "px";
+
+        glow.style.top =
+          event.clientY + "px";
+
+      }
+    );
+
+  </script>
+
+</body>
+</html>
